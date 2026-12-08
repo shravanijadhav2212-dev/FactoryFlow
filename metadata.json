@@ -1,0 +1,6 @@
+{
+  "name": "FactoryFlow AI",
+  "description": "Smart Maintenance Response & Downtime Intelligence platform for industrial equipment monitoring, breakdown triage, work orders, spare parts, and AI diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
